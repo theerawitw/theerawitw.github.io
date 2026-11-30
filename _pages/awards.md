@@ -6,26 +6,24 @@ author_profile: true
 ---
 
 <p style="color: grey; font-size: small;">
-    Last updated: July 2026
+    Last updated: November 2026
 </p>
 
 Grants
+* INFORM Thailand Study: Data Analysis and Publication Support (2026–2027)
+	* $43,000 industry-funded research contract from Novo Nordisk Pharma (Thailand) Ltd. (PI)
 * National EEG Data Sharing Platform and AI-Assisted Clinical Decision Support System for Seizure Detection and Management (2026–2027)
-	* $570,000 (THB 18.7 million) competitively awarded government contract through a national procurement by the Bureau of Digital Health, Office of the Permanent Secretary, Ministry of Public Health, Thailand (Project Director)
+	* $570,000 (THB 18.7 million) competitively awarded government contract through a national procurement by the Bureau of Digital Health, Office of the Permanent Secretary, Ministry of Public Health, Thailand (PI)
 * FitSloth AI Care Co-Pilot (2026-2027)
-	* $130,770 Funding from FitSloth Co., Ltd. and National Innovation Agency (NIA) (Project Advisor)
+	* $130,770 Funding from FitSloth Co., Ltd. and National Innovation Agency (NIA) (PI)
 * Development of AI Algorithms for Detecting Obstructive Sleep Apnea Using Photoplethysmography (PPG) Data from Wearable Devices (2025-2026)
 	* $13,400 Funding from Fundamental Fund (FF) of Thailand managed by Thailand Science Research and Innovation (TSRI) (PI)
 * Developing an AI (LLM-based) System to Support Climate Consulting Tasks (2025)
 	* $11,600 funding from THE CREAGY CO., LTD. (PI)
 * A Large Language Model (LLM)-based Co-Pilot System for Nutritionists Servicing Digital Therapeutics (2024)
 	* $8,800 funding from FitSloth Co., Ltd. (PI)
-* Home-used Sleep Test Solution for Proactive Prescreening in People with Suspected Obstructive Sleep Apnea (B-Sense) (2024 – Terminated)
-	* $40,840 funding from National Innovation Agency (NIA) (PI)
 * Personalized immune checkpoint inhibitor response prediction in Thai lung cancer patients by transcriptomics and artificial intelligence for effective patient treatment selection (2023–2027)
 	* $387,000 funding from (PMU B) National Higher Education Science Research and Innovation Policy Council (co-PI)
-* Co-Founding University Spin-off Company, Sense AI Company Limited (SensAI) (2023–2024)
-	* $280,000 pre-seed funding from VISUP Company Limited
 * A Novel Wearable Photoplethysmography Dataset for Cardiovascular Monitoring (2023–2025)
 	* $105,400 funding from The Siam Commercial Bank Public Company Limited (PI)
 * ViSens: Vibration and Current Sensing System for Drone Base Condition Monitoring (2023–2024)
