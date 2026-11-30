@@ -19,6 +19,8 @@ S. Santiwongkarn et al., **AutoPPGEncoder: Autoencoder Training with Two-Stage P
 
 W. Polpakdee et al., **M2-Net: A Multiscale Multi-Task Neural Network for EEG-Based Seizure Detection,** in IEEE Sensors Journal, doi: 10.1109/JSEN.2026.3680325. [[PDF]](https://ieeexplore.ieee.org/document/11477998)
 
+K. Ueafuea et al., "CouplingNet: A Physiologically Informed Multitask Framework for Efficient Multiparameter Sensing of Heart and Respiratory Rates From a Single PPG Sensor," in IEEE Sensors Letters, vol. 10, no. 9, pp. 5505504-5505504, Sept. 2026, Art no. 5505504, doi: 10.1109/LSENS.2026.3722176. [[PDF]](https://ieeexplore.ieee.org/document/11646928)
+
 2025
 ------
 S. Kongwudhikunakorn et al., **EEGMeNet: End-to-End Multi-Task Neural Network for Brain-Based Mental Workload Classification,** in IEEE Internet of Things Journal, doi: 10.1109/JIOT.2025.3593907.  [[PDF]](https://ieeexplore.ieee.org/document/11104848)
