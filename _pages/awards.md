@@ -10,7 +10,9 @@ author_profile: true
 </p>
 
 Grants
+
 **Secured USD 1.52 million (approximately THB 50 million) in research funding and competitively awarded research contracts as Principal Investigator (PI) across 13 projects.**
+
 * Food Noise and Patient-Reported Outcomes with Semaglutide (2026–2027)
 	* $43,000 research contract secured through competitive bidding from Novo Nordisk Pharma (Thailand) Ltd. (PI)
 * National EEG Data Sharing Platform and AI-Assisted Clinical Decision Support System for Seizure Detection and Management (2026–2027)
