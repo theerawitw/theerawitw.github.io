@@ -42,7 +42,7 @@ Grants
 * PIG Signaller Detection Logic Development Service (2021)
 	* $10,000 funding from PTTEP International Limited (Yangon Branch) (PI)
 * Artificial Intelligence in Sleep Medicine (2020–2023)
-	* $12,000 funding from PTT Public Company Limited
+	* $12,000 funding from PTT Public Company Limited (PI)
 	* $169,700 funding from (PMU C) National Higher Education Science Research and Innovation Policy Council (PI)
 * Brain-Computer Interfaces and EEG Applications (2018–2023)
 	* $32,000 funding from National Research Council of Thailand (NRCT) (PI)
