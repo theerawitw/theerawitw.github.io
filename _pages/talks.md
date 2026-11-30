@@ -6,11 +6,13 @@ author_profile: true
 ---
 
 <p style="color: grey; font-size: small;">
-    Last updated: July 2026
+    Last updated: November 2026
 </p>
 
 Invited Talks and Thesis Assessment (2026)
 ------
+* Invited Speaker — Session: “AI for Science,” Thailand Tech Talent Connect 2026, Bangkok, Thailand.
+* Invited Speaker — Session: Medical Artificial Intelligence, BDMS Academic Annual Meeting 2026, Bangkok, Thailand
 * Invited Tutorial Speaker at IEEE BioSensors 2026, Bangkok, Thailand
 * Invited Speaker for AI-Assisted Tools in Research Writing, Faculty of Liberal Arts and Science, Kasetsart University, Kamphaeng Saen Campus, Thailand
 * Invited Opening Keynote Speaker and External Expert for Medical AI at the Flagship Research Project Forum, Faculty of Medicine Siriraj Hospital, Mahidol University, Thailand
@@ -25,7 +27,7 @@ Invited Talks and Thesis Assessment (2026)
 Invited Talks (2025)
 ------
 * Selected as the representative from Thailand with full financial support from the National Research Council of Thailand (NRCT), I have been invited to the 22nd Science and Technology in Society (STS) Forum in Kyoto — a global gathering of world leaders, Nobel Laureates, and top executives shaping the future of science and technology.
-* Invited Speaker — Session: Medical Artificial Intelligence: The Present & Future of Medicine, BDMS Academic Annual Meeting, Bangkok, Thailand
+* Invited Speaker — Session: Medical Artificial Intelligence: The Present & Future of Medicine, BDMS Academic Annual Meeting 2025, Bangkok, Thailand
 * Plenary Speaker at Digital Health and Innovation in Nursing and Health Science: Shaping a Healthier Tomorrow and Global Sustainability” (DHIT 2025), Khon Kaen, Thailand
 * เป็นวิทยากรในการฝึกอบรมหลักสูตร “การพัฒนาผู้บริหารสถาบันผลิตแพทย์แห่งประเทศไทย” รุ่นที่ 24, at Faculty of Medicine, Chulalongkorn University, Bangkok, Thailand
 * Invited Speaker at Human-cEntered AI and Robotics for Assistive and Rehabilitative Technology towards Good Health and Well-being (HEART), Bangkok, Thailand
