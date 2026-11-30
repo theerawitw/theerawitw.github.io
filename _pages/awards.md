@@ -10,8 +10,8 @@ author_profile: true
 </p>
 
 Grants
-* INFORM Thailand Study: Data Analysis and Publication Support (2026–2027)
-	* $43,000 industry-funded research contract from Novo Nordisk Pharma (Thailand) Ltd. (PI)
+* Food Noise and Patient-Reported Outcomes with Semaglutide (2026–2027)
+	* $43,000 research contract secured through competitive bidding from Novo Nordisk Pharma (Thailand) Ltd. (PI)
 * National EEG Data Sharing Platform and AI-Assisted Clinical Decision Support System for Seizure Detection and Management (2026–2027)
 	* $570,000 (THB 18.7 million) competitively awarded government contract through a national procurement by the Bureau of Digital Health, Office of the Permanent Secretary, Ministry of Public Health, Thailand (PI)
 * FitSloth AI Care Co-Pilot (2026-2027)
