@@ -54,6 +54,7 @@ Grants
 	* $19,600 funding from Thailand Research Funding (PI)
   
 Awards
+* Outstanding Research Award 2027 (Highest Distinction), National Research Council of Thailand (NRCT), for the work entitled “Pioneering Thailand’s AI Ecosystem for Health and Medicine: From Foundational Research to Clinical and Societal Impact.”
 * Outstanding Research Award 2025, National Research Council of Thailand (NRCT),
 for the project “Development of Multi-Task and Multi-Objective Artificial Intelligence Architectures for EEG and PPG Signal Processing.”
 * Young Scientist Awards 2024 (of Thailand), Foundation for the Promotion of Science and Technology under the Patronage of His Majesty the King
