@@ -8,7 +8,7 @@ redirect_from:
 ---
 
 <p style="color: grey; font-size: small;">
-    Last updated: July 2026
+    Last updated: November 2026
 </p>
 
 Theerawit Wilaiprasitporn received his Ph.D. in Engineering from the Graduate School of Information Science and Engineering at the Tokyo Institute of Technology, Japan, in 2017. He specializes in AI applications for health and medical purposes. He founded [Interfaces](https://www.facebook.com/interfaces.brainvistec/), an AI-driven health research team at the Vidyasirimedhi Institute of Science and Technology (VISTEC) in Thailand. From 2018 to November 2026, he has secured USD 1.52 million (approximately THB 50 million) in research funding and competitively awarded research contracts as Principal Investigator (PI) across 13 projects.
